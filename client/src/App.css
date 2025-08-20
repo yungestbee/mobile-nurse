@@ -1,0 +1,103 @@
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body{
+  background-color:lightsteelblue;
+}
+.App {
+  text-align: center;
+  padding: 2rem;
+  font-family: sans-serif;
+  }
+
+.controls {
+  margin-top: 2rem;
+}
+
+.buttons {
+  width: 50rem;
+  justify-content: center;
+  justify-self: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin-bottom: 30px;
+}
+
+.forward,
+.backward,
+.sides {
+  margin: 20px;
+}
+.forward button{
+  background-color: greenyellow;
+  color:#000;
+}
+
+.stop button{
+  background-color: red;
+  color: #fff;
+}
+
+.sides{
+  display: flex;
+  justify-content: space-evenly;
+}
+.sides .left {
+  background-color: blueviolet;
+  color: #fff;
+}
+
+.sides .right {
+  background-color: rgb(220, 43, 226);
+  color: #fff;
+}
+button {
+  padding: 1rem 2rem;
+  font-size: 1.1rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  width: 13rem;
+  background-color: rgb(0, 102, 255);
+  color: #fff;
+}
+
+button:hover {
+  background-color: #0056b3;
+}
+
+.control{
+display: flex;
+justify-content: space-evenly;
+width: 50rem;
+justify-self: center;
+}
+
+/* Mobile view */
+@media (max-width: 768px) {
+  .buttons,
+  .control {
+    width: 100%;
+
+  }
+
+  button {
+    width: 70%; /* Full width buttons for easy tapping */
+    font-size: 1rem;
+    padding: 0.8rem 1rem;
+  }
+
+  .forward,
+  .backward,
+  .sides {
+    margin: 25px 0;
+    width: 100%;
+  }
+
+  .sides {
+    gap: 1rem;
+  }
+}
